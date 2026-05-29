@@ -134,4 +134,4 @@ hermes mcp add postgres-advanced --command "node /path/to/postgres-advanced/dist
 
 ## 📄 License
 
-MIT © 2025 [phongnd93](https://github.com/phongnd93)
+MIT © 2025 [CogniTool](https://github.com/CogniTool)

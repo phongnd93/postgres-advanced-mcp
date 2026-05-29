@@ -10,7 +10,16 @@
     "dev": "tsc --watch"
   },
   "keywords": ["mcp", "postgresql", "database", "dba", "performance"],
+  "author": "Phong Nguyen <phongnd93@users.noreply.github.com>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CogniTool/postgres-advanced-mcp"
+  },
+  "homepage": "https://github.com/CogniTool/postgres-advanced-mcp#readme",
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.12.0",
     "pg": "^8.13.0",
