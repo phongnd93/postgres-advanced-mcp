@@ -1,27 +1,24 @@
 {
-  "name": "@mcp-marketplace/postgres-advanced",
+  "name": "postgres-advanced-mcp",
   "version": "0.1.0",
-  "description": "MCP Server: PostgreSQL Advanced — schema explorer, query analyzer, migration tools, performance insights",
-  "main": "dist/index.js",
+  "description": "MCP server providing advanced PostgreSQL tools for DBA and developer workflows",
   "type": "module",
+  "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
-    "dev": "tsx src/index.ts",
     "start": "node dist/index.js",
-    "lint": "eslint src/",
-    "test": "vitest"
+    "dev": "tsc --watch"
   },
-  "keywords": ["mcp", "postgresql", "database", "schema", "migration", "performance"],
-  "author": "MCP Marketplace",
+  "keywords": ["mcp", "postgresql", "database", "dba", "performance"],
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "pg": "^8.13.0",
     "zod": "^3.23.0"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
-    "tsx": "^4.19.0",
-    "typescript": "^5.6.0",
-    "vitest": "^2.0.0"
+    "@types/node": "^20.11.0",
+    "@types/pg": "^8.11.0",
+    "typescript": "^5.3.0"
   }
 }

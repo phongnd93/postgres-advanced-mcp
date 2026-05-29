@@ -1,0 +1,34 @@
+# Smithery configuration for postgres-advanced-mcp
+name: postgres-advanced-mcp
+displayName: PostgreSQL Advanced MCP Server
+description: Advanced PostgreSQL tools for DBA workflows - query analysis, index advice, schema diffs, deadlock detection, and bloat analysis.
+version: 0.1.0
+author: MCP Marketplace
+
+runtime: node
+entryPoint: dist/index.js
+
+env:
+  - name: DATABASE_URL
+    description: PostgreSQL connection string (e.g. postgresql://user:pass@localhost:5432/dbname)
+    required: true
+
+install:
+  command: npm
+  args: ["install"]
+
+build:
+  command: npm
+  args: ["run", "build"]
+
+tools:
+  - name: pg_explain_analyze
+    description: Run EXPLAIN ANALYZE on a query and get AI-friendly performance interpretation
+  - name: pg_index_advisor
+    description: Analyze queries and table stats to recommend optimal indexes
+  - name: pg_schema_diff
+    description: Compare two database schemas and generate migration SQL
+  - name: pg_deadlock_detector
+    description: Check for lock contention, blocking chains, and recent deadlocks
+  - name: pg_table_bloat
+    description: Estimate table/index bloat and suggest VACUUM schedules
